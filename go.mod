@@ -15,7 +15,7 @@ require (
 	github.com/timshannon/bolthold v0.0.0-20240314194003-30aac6950928
 	go.etcd.io/bbolt v1.5.0
 	golang.org/x/sync v0.25.0
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 )
 
 require (
